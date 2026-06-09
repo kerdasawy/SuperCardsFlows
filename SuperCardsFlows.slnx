@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="01_Core_SuperCardsFlows/01_Core_SuperCardsFlows.csproj" />
+  <Project Path="02_DataAccess_SuperCardsFlows/02_DataAccess_SuperCardsFlows.csproj" />
+  <Project Path="03_Service_SuperCardsFlows/03_Service_SuperCardsFlows.csproj" />
+  <Project Path="SuperCardsFlows/05_UI_Mobile_SuperCardsFlows.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
