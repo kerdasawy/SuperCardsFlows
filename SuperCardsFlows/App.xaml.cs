@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace SuperCardsFlows
+namespace UI_Mobile_SuperCardsFlows
 {
     public partial class App : Application
     {

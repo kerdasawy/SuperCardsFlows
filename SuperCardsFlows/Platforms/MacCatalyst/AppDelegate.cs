@@ -1,6 +1,6 @@
 ﻿using Foundation;
 
-namespace SuperCardsFlows
+namespace UI_Mobile_SuperCardsFlows
 {
     [Register("AppDelegate")]
     public class AppDelegate : MauiUIApplicationDelegate

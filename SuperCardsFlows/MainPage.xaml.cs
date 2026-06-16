@@ -1,4 +1,4 @@
-﻿namespace SuperCardsFlows
+﻿namespace UI_Mobile_SuperCardsFlows
 {
     public partial class MainPage : ContentPage
     {

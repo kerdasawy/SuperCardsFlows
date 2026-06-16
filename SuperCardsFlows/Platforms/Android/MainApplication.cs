@@ -1,7 +1,7 @@
 ﻿using Android.App;
 using Android.Runtime;
 
-namespace SuperCardsFlows
+namespace UI_Mobile_SuperCardsFlows
 {
     [Application]
     public class MainApplication : MauiApplication

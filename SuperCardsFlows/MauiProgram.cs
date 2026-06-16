@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 
-namespace SuperCardsFlows
+namespace UI_Mobile_SuperCardsFlows
 {
     public static class MauiProgram
     {

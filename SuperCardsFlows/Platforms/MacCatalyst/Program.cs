@@ -2,7 +2,7 @@
 
 using UIKit;
 
-namespace SuperCardsFlows
+namespace UI_Mobile_SuperCardsFlows
 {
     public class Program
     {
